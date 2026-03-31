@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+        <string name="app_name">Online Audio</string>
+    <string name="playlist_online">PlayList Online</string>
+    <string name="anadir_audio_online">Add Online Audio</string>
+    <string name="hint_titulo">Audio title</string>
+    <string name="hint_url">Audio URL</string>
+    <string name="guardar_audio">Save Audio</string>
+    <string name="todos_campos_obligatorios">All fields are required</string>
+    <string name="audio_guardado_ok">Audio saved correctly</string>
+    <string name="reproductor_audio">Audio Player</string>
+    <string name="titulo_audio">Audio title</string>
+    <string name="url_audio">Audio URL</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="stop">Stop</string>
+    <string name="volver">Back</string>
+    <string name="imposible_reproducir">Unable to play audio</string>
+    <string name="menu_anadir">Add</string>
+    <string name="menu_salir">Exit</string>
+</resources>
